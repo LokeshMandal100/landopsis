@@ -1,0 +1,151 @@
+
+> landopsis@1.0.0 build
+> turbo run build
+
+• Packages in scope: @landopsis/auth-service, @landopsis/booking-service, @landopsis/concierge-service, @landopsis/constants, @landopsis/notification-service, @landopsis/payment-service, @landopsis/search-service, @landopsis/security, @landopsis/subscription-service, @landopsis/types, @landopsis/user-service, @landopsis/wallet-service, landopsis-mobile
+• Running build in 13 packages
+• Remote caching disabled
+@landopsis/concierge-service:build: cache miss, executing 2ccb825590ba7ae9
+@landopsis/booking-service:build: cache miss, executing 902110e0600355a5
+@landopsis/subscription-service:build: cache miss, executing 82667c650bb2952e
+@landopsis/notification-service:build: cache miss, executing c1ecbb1c75712d8c
+@landopsis/user-service:build: cache miss, executing 7575ade52b31bd04
+@landopsis/search-service:build: cache miss, executing 19b92c5f18ef34ea
+@landopsis/wallet-service:build: cache miss, executing 20eaa73d402537ea
+@landopsis/payment-service:build: cache miss, executing f91707474ccaed7b
+@landopsis/auth-service:build: cache miss, executing bbea9cf8246b02d0
+@landopsis/concierge-service:build: 
+@landopsis/concierge-service:build: > @landopsis/concierge-service@1.0.0 build
+@landopsis/concierge-service:build: > tsc
+@landopsis/concierge-service:build: 
+@landopsis/wallet-service:build: 
+@landopsis/wallet-service:build: > @landopsis/wallet-service@1.0.0 build
+@landopsis/wallet-service:build: > tsc
+@landopsis/wallet-service:build: 
+@landopsis/user-service:build: 
+@landopsis/user-service:build: > @landopsis/user-service@1.0.0 build
+@landopsis/user-service:build: > tsc
+@landopsis/user-service:build: 
+@landopsis/subscription-service:build: 
+@landopsis/subscription-service:build: > @landopsis/subscription-service@1.0.0 build
+@landopsis/subscription-service:build: > tsc
+@landopsis/subscription-service:build: 
+@landopsis/search-service:build: 
+@landopsis/search-service:build: > @landopsis/search-service@1.0.0 build
+@landopsis/search-service:build: > tsc
+@landopsis/search-service:build: 
+@landopsis/payment-service:build: 
+@landopsis/payment-service:build: > @landopsis/payment-service@1.0.0 build
+@landopsis/payment-service:build: > tsc
+@landopsis/payment-service:build: 
+@landopsis/notification-service:build: 
+@landopsis/notification-service:build: > @landopsis/notification-service@1.0.0 build
+@landopsis/notification-service:build: > tsc
+@landopsis/notification-service:build: 
+@landopsis/auth-service:build: 
+@landopsis/auth-service:build: > @landopsis/auth-service@1.0.0 build
+@landopsis/auth-service:build: > tsc
+@landopsis/auth-service:build: 
+@landopsis/booking-service:build: 
+@landopsis/booking-service:build: > @landopsis/booking-service@1.0.0 build
+@landopsis/booking-service:build: > tsc
+@landopsis/booking-service:build: 
+@landopsis/search-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/search-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/search-service:build:   The file is in the program because:
+@landopsis/search-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/search-service/tsconfig.json'
+@landopsis/search-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/search-service:build: npm error code 2
+@landopsis/search-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\search-service
+@landopsis/search-service:build: npm error workspace @landopsis/search-service@1.0.0
+@landopsis/search-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\search-service
+@landopsis/search-service:build: npm error command failed
+@landopsis/search-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/booking-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/booking-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/booking-service:build:   The file is in the program because:
+@landopsis/booking-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/booking-service/tsconfig.json'
+@landopsis/concierge-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/concierge-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/concierge-service:build:   The file is in the program because:
+@landopsis/concierge-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/concierge-service/tsconfig.json'
+@landopsis/booking-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/booking-service:build: npm error code 2
+@landopsis/booking-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\booking-service
+@landopsis/booking-service:build: npm error workspace @landopsis/booking-service@1.0.0
+@landopsis/booking-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\booking-service
+@landopsis/booking-service:build: npm error command failed
+@landopsis/booking-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/concierge-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/concierge-service:build: npm error code 2
+@landopsis/concierge-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\concierge-service
+@landopsis/concierge-service:build: npm error workspace @landopsis/concierge-service@1.0.0
+@landopsis/concierge-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\concierge-service
+@landopsis/concierge-service:build: npm error command failed
+@landopsis/concierge-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/subscription-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/subscription-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/subscription-service:build:   The file is in the program because:
+@landopsis/subscription-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/subscription-service/tsconfig.json'
+@landopsis/wallet-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/wallet-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/wallet-service:build:   The file is in the program because:
+@landopsis/wallet-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/wallet-service/tsconfig.json'
+@landopsis/subscription-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/subscription-service:build: npm error code 2
+@landopsis/subscription-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\subscription-service
+@landopsis/subscription-service:build: npm error workspace @landopsis/subscription-service@1.0.0
+@landopsis/subscription-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\subscription-service
+@landopsis/subscription-service:build: npm error command failed
+@landopsis/subscription-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/wallet-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/wallet-service:build: npm error code 2
+@landopsis/wallet-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\wallet-service
+@landopsis/wallet-service:build: npm error workspace @landopsis/wallet-service@1.0.0
+@landopsis/wallet-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\wallet-service
+@landopsis/wallet-service:build: npm error command failed
+@landopsis/wallet-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/auth-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/auth-service/src/auth.integration.spec.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/auth-service:build:   The file is in the program because:
+@landopsis/auth-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/auth-service/tsconfig.json'
+@landopsis/auth-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/auth-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/auth-service:build:   The file is in the program because:
+@landopsis/auth-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/auth-service/tsconfig.json'
+@landopsis/notification-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/notification-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/notification-service:build:   The file is in the program because:
+@landopsis/notification-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/notification-service/tsconfig.json'
+@landopsis/payment-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/payment-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/payment-service:build:   The file is in the program because:
+@landopsis/payment-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/payment-service/tsconfig.json'
+@landopsis/user-service:build: error TS6059: File 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/user-service/src/main.ts' is not under 'rootDir' 'C:/Users/offic/OneDrive/Desktop/Landopsis/src'. 'rootDir' is expected to contain all source files.
+@landopsis/user-service:build:   The file is in the program because:
+@landopsis/user-service:build:     Matched by include pattern 'src/**/*' in 'C:/Users/offic/OneDrive/Desktop/Landopsis/services/user-service/tsconfig.json'
+@landopsis/auth-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/auth-service:build: npm error code 2
+@landopsis/auth-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\auth-service
+@landopsis/auth-service:build: npm error workspace @landopsis/auth-service@1.0.0
+@landopsis/auth-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\auth-service
+@landopsis/auth-service:build: npm error command failed
+@landopsis/auth-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/notification-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/notification-service:build: npm error code 2
+@landopsis/notification-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\notification-service
+@landopsis/notification-service:build: npm error workspace @landopsis/notification-service@1.0.0
+@landopsis/notification-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\notification-service
+@landopsis/notification-service:build: npm error command failed
+@landopsis/notification-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/payment-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/payment-service:build: npm error code 2
+@landopsis/payment-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\payment-service
+@landopsis/payment-service:build: npm error workspace @landopsis/payment-service@1.0.0
+@landopsis/payment-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\payment-service
+@landopsis/payment-service:build: npm error command failed
+@landopsis/payment-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+@landopsis/user-service:build: npm error Lifecycle script `build` failed with error:
+@landopsis/user-service:build: npm error code 2
+@landopsis/user-service:build: npm error path C:\Users\offic\OneDrive\Desktop\Landopsis\services\user-service
+@landopsis/user-service:build: npm error workspace @landopsis/user-service@1.0.0
+@landopsis/user-service:build: npm error location C:\Users\offic\OneDrive\Desktop\Landopsis\services\user-service
+@landopsis/user-service:build: npm error command failed
+@landopsis/user-service:build: npm error command C:\windows\system32\cmd.exe /d /s /c tsc
+
+ Tasks:    0 successful, 9 total
+Cached:    0 cached, 9 total
+  Time:    12.713s 
+Failed:    @landopsis/search-service#build
+
